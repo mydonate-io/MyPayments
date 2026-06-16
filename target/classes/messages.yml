@@ -1,0 +1,32 @@
+# ======
+# Начиная с версии 1.16 во всех сообщениях и во всех файлах конфигурации
+# можно использовать HEX формат с помощью &#FFFFFFСообщение
+# ======
+noPerms:
+  - '&9My&bPayments &8- &cУ Вас недостаточно прав!'
+
+mypayments:
+  usage:
+    - '&9My&bPayments &8- &7Помощь'
+    - '&f/mypayments reload &8- &eПерезагрузить плагин'
+    - '&f/mypayments status &8- &eСтатус работы плагина'
+    - '&f/mypayments debug <on/off> &8- &eПереключить отладку'
+  reload:
+    - '&9My&bPayments &8- &aПлагин перезагружен! &7({time}мс)'
+  status:
+    - '&9My&bPayments &7Статус'
+    - '&7▪&f Версия: &e{version}'
+    - '&7▪&f Корзина: &f{cart}'
+    - '&7▪&f Отладка: &f{debug}'
+    - '&7▪&f Связь с магазином:'
+    - '&r &f{shopStatus}'
+  debugOn:
+    - '&9My&bPayments &8- &fРежим отладки&a включен&7!'
+  debugOff:
+    - '&9My&bPayments &8- &fРежим отладки&c выключен&7!'
+
+cart:
+  disabled:
+    - '&9My&bPayments &8- &fКорзина отключена на этом сервере'
+  notify:
+    - '&9My&bPayments &8- &fУ Вас в корзине есть товары. Открыть - &e/cart'

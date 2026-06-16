@@ -1,0 +1,11 @@
+name: 'MyPayments'
+version: '2.2.0'
+main: io.mydonate.mypayments.MyPaymentsPlugin
+api-version: 1.16
+authors: [ MyDonate Developers and Contributors ]
+website: 'https://mydonate.io'
+softdepend:
+  - LuckPerms
+commands:
+  mypayments:
+  cart:
