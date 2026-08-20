@@ -26,6 +26,7 @@ public class ConfigurationService implements Service {
     private final ConfigFile configFile;
     private final MessagesFile messagesFile;
     private final CartFile cartFile;
+    private final AnimationFile animationFile;
 
     public ConfigurationService(Plugin plugin) {
         this.plugin = plugin;
@@ -34,6 +35,7 @@ public class ConfigurationService implements Service {
         configFile = new ConfigFile(plugin);
         messagesFile = new MessagesFile();
         cartFile = new CartFile();
+        animationFile = new AnimationFile();
     }
 
     private int getCurrentVersion() {
@@ -88,6 +90,7 @@ public class ConfigurationService implements Service {
         saveAndLoadResource(configFile);
         saveAndLoadResource(messagesFile);
         saveAndLoadResource(cartFile);
+        saveAndLoadResource(animationFile);
     }
 
     private void saveAndLoadResource(@NotNull ConfigurationFile configurationFile) {
