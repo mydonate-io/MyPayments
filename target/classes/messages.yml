@@ -30,3 +30,14 @@ cart:
     - '&9My&bPayments &8- &fКорзина отключена на этом сервере'
   notify:
     - '&9My&bPayments &8- &fУ Вас в корзине есть товары. Открыть - &e/cart'
+
+animationTest:
+  usage:
+    - '&9My&bPayments &8- &7Тест анимаций покупки'
+    - '&f/animationtest <тип/random> &8- &eЗапустить анимацию'
+  disabled:
+    - '&9My&bPayments &8- &cТестирование анимаций отключено'
+  unknown:
+    - '&9My&bPayments &8- &cНеизвестный тип анимации'
+  played:
+    - '&9My&bPayments &8- &aЗапущена анимация &f{animation}'

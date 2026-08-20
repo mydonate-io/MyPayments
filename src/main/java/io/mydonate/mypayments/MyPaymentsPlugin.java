@@ -1,5 +1,6 @@
 package io.mydonate.mypayments;
 
+import io.mydonate.mypayments.animation.AnimationService;
 import io.mydonate.mypayments.announcement.AnnouncementService;
 import io.mydonate.mypayments.cart.CartService;
 import io.mydonate.mypayments.command.CommandService;
@@ -36,6 +37,7 @@ public final class MyPaymentsPlugin extends JavaPlugin {
     private MessengerService messengerService;
     private LogsService logsService;
     private ShopService shopService;
+    private AnimationService animationService;
     private CommandService commandService;
 
     private Metrics metrics;
@@ -71,6 +73,8 @@ public final class MyPaymentsPlugin extends JavaPlugin {
         shopService = new ShopService(this, configurationService, announcementService, cartService,
                 messengerService, logsService, upgradeService);
         shopService.enable();
+        animationService = new AnimationService(this, configurationService);
+        animationService.enable();
         commandService = new CommandService(this, configurationService, cartService, announcementService);
         commandService.enable();
 
@@ -93,6 +97,7 @@ public final class MyPaymentsPlugin extends JavaPlugin {
         messengerService.reload();
         logsService.reload();
         shopService.reload();
+        animationService.reload();
         commandService.reload();
     }
 
@@ -101,6 +106,7 @@ public final class MyPaymentsPlugin extends JavaPlugin {
         if (metrics != null) metrics.shutdown();
 
         if (commandService != null) commandService.disable();
+        if (animationService != null) animationService.disable();
         if (shopService != null) shopService.disable();
         if (logsService != null) logsService.disable();
         if (messengerService != null) messengerService.disable();

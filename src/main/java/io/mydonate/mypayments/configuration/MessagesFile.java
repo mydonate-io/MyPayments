@@ -22,7 +22,6 @@ public class MessagesFile implements ConfigurationFile {
     private final List<String> cartDisabled = new ArrayList<>();
     private final List<String> cartNotify = new ArrayList<>();
 
-
     @Override
     public @NotNull String fileName() {
         return "messages.yml";

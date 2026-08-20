@@ -9,9 +9,11 @@
 # Команды:
 #   /mypayments - админ команды
 #   /cart - открыть корзину
+#   /animationtest - тест анимаций покупки (см. animations.yml)
 # Права:
 #   mypayments.command.mypayments - доступ к /mypayments
 #   mypayments.command.cart - доступ к /cart
+#   mypayments.command.animationtest - доступ к /animationtest
 # ======
 # Не трогайте этот параметр! Он нужен для корректных обновлений
 configVersion: 4
